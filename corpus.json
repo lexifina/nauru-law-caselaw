@@ -1,0 +1,11 @@
+{
+  "path": "nauru/national/caselaw",
+  "name": "Nauru: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "nr/national/caselaw",
+  "coverage": "532 decisions of the courts of Nauru (and the High Court of Australia on appeals from Nauru), one file and one commit each, dated the day of the decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
